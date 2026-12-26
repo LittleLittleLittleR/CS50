@@ -6,3 +6,12 @@ __pycache__/
 *.pdb
 *.egg
 *.egg-info/
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.sqlite3
+*.sqlite3-journal
