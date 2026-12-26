@@ -178,8 +178,6 @@ def place_bid(request, listing_id):
         listing = get_listing(listing_id)
         highest_bid_amt = Bid.objects.filter(item=listing).aggregate(Max('amount'))['amount__max']
         user = request.user
-        print("HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII")
-        print(f"Bid amount: {bid}, Highest bid: {highest_bid_amt}")
 
         if check_bid(bid, listing.starting_price, highest_bid_amt):
             new_bid = Bid(
