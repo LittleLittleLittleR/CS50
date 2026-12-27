@@ -228,7 +228,7 @@ class MinesweeperAI():
                 if not (s.count > 0) or new_s.cells == s.cells:
                     continue
                 elif new_s.cells.issubset(s.cells):
-                    diff = list(new_s.cells.difference(s.cells))
+                    diff = list(s.cells.difference(new_s.cells))
                     self.knowledge.append(Sentence(diff, s.count - new_s.count))
 
         self.knowledge = [s for s in self.knowledge if s.cells]
