@@ -1,10 +1,5 @@
-# Network Project
+# Network
 
-A simple social media platform
+A small social network: post, like, follow people and edit your own posts.
 
-### How to run
-
-1. Activate or create a venv if needed
-2. In terminal run:
-  - `pip install -r requirements.txt`
-  - `python manage.py runserver`
+What it does and how to run it are in the [WebDev guide](../../README.md#network). Follow the install step there: the older versions pinned in this folder's `requirements.txt` don't install on recent Python versions, and the app runs on Django 5.2 without Pillow.
